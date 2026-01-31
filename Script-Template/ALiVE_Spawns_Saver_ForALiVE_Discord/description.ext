@@ -1,0 +1,7 @@
+//spawnsaver system for ALiVE by Blackhawk Thunderpause
+
+class Extended_Init_EventHandlers { 
+	class Item_MobilePhone {
+		init = "_this call (compile preprocessFileLineNumbers 'scripts\spawnsource.sqf')";
+	};
+};
